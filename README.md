@@ -13,7 +13,8 @@ Databricks Lakebase (managed Postgres).
 Python · HTML templates · Databricks Apps · Lakebase (Postgres)
 
 ## Run it
+```
 pip install -r requirements.txt
 python app.py
-
+```
 Built while working through a data engineering bootcamp (2026).
